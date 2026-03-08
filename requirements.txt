@@ -1,0 +1,14 @@
+# Air Canvas Project Dependencies
+
+# Web Framework
+Flask==2.0.1
+
+# Image Processing
+Pillow==8.4.0
+
+# Frontend Library
+React==17.0.2
+
+# Additional Libraries
+numpy==1.21.2
+pandas==1.3.3
